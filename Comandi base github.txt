@@ -25,10 +25,13 @@ git commit -m "Messaggio della committata" #per eseguire una committata con un m
 git log --oneline -n 3 #per vedere gli ultimi 3 commit in formato compatto
 
 git push -u origin <nome-branch> #per inviare le modifiche al repository remoto
+git push origin --delete <nome-branch> #per eliminare un branch remoto
 
 git branch #per vedere i branch esistenti
 git branch <nome-branch> #per creare un nuovo branch
 git branch -a #per vedere tutti i branch, locali e remoti
+git branch -d <nome-branch> #per eliminare un branch locale
 
 git switch -c feature/test #per creare e spostarsi su un nuovo branch
 
+git merge <nome-branch> #per unire un branch nel branch corrente
