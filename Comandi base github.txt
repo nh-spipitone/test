@@ -1,0 +1,24 @@
+###Comandi base github
+
+git --version #per controllare la versione di git installata
+
+git config --global user.name "Tuo Nome" #per impostare il nome utente globale
+git config --global user.email "tuo@email.com" #per impostare l'email globale
+git config --global init.defaultBranch main #per impostare il nome del branch principale di default
+
+git init #per inizializzare un repository git in una cartella
+git clone <url-del-repo> #per clonare un repository esistente
+
+git status #per controllare lo stato dei file nel repository
+
+git diff #per vedere le differenze tra i file modificati e l'ultima versione committata
+git diff --staged #per vedere le differenze tra i file staged e l'ultima versione committata
+
+
+# Come aggiungere file al repository ed eseguire una committata
+
+git status 
+git add <nome-file> #per aggiungere un file specifico all'area di staging / git add . #per aggiungere tutti i file modificati all'area di staging
+git commit -m "Messaggio della committata" #per eseguire una committata con un messaggio descrittivo
+git log --oneline -n 3 #per vedere gli ultimi 3 commit in formato compatto
+
