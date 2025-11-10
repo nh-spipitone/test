@@ -14,6 +14,8 @@ git status #per controllare lo stato dei file nel repository
 git diff #per vedere le differenze tra i file modificati e l'ultima versione committata
 git diff --staged #per vedere le differenze tra i file staged e l'ultima versione committata
 
+git remote add origin <url-del-repo> #per collegare il repository locale a un repository remoto
+
 
 # Come aggiungere file al repository ed eseguire una committata
 
@@ -21,4 +23,12 @@ git status
 git add <nome-file> #per aggiungere un file specifico all'area di staging / git add . #per aggiungere tutti i file modificati all'area di staging
 git commit -m "Messaggio della committata" #per eseguire una committata con un messaggio descrittivo
 git log --oneline -n 3 #per vedere gli ultimi 3 commit in formato compatto
+
+git push -u origin <nome-branch> #per inviare le modifiche al repository remoto
+
+git branch #per vedere i branch esistenti
+git branch <nome-branch> #per creare un nuovo branch
+git branch -a #per vedere tutti i branch, locali e remoti
+
+git switch -c feature/test #per creare e spostarsi su un nuovo branch
 
